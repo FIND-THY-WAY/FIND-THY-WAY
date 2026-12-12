@@ -1,0 +1,27 @@
+{
+  "name": "mate-api",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Mate trotro network API: route database, journey planner, community submissions and verification.",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "node --watch src/server.ts",
+    "start": "node src/server.ts",
+    "seed": "node src/seed.ts --reset",
+    "geometry": "node src/build-geometry.ts",
+    "test": "node --test test/*.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@fastify/cors": "^11.4.3",
+    "@fastify/static": "^11.0.0",
+    "fastify": "^5.12.9"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.5",
+    "typescript": "^6.0.3"
+  }
+}

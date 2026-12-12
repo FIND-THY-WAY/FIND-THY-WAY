@@ -1,0 +1,3 @@
+/* Web only: make the browser page behave like an installed app on a phone. */
+html, body { overflow-x: hidden; overscroll-behavior: none; }
+body { -webkit-tap-highlight-color: transparent; -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
